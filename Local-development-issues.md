@@ -2,9 +2,9 @@
 
 Comes from the image_effects module and a library that uses dgettext.
 
-https://github.com/shivammathur/homebrew-php/issues/1862
+* https://github.com/shivammathur/homebrew-php/issues/1862
 
-https://github.com/Homebrew/homebrew-core/issues/137431
+* https://github.com/Homebrew/homebrew-core/issues/137431
 
 
 Temp change to "fix" the problem:
