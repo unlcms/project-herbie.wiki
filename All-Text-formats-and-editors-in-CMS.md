@@ -23,6 +23,7 @@
    * Tandem Content Type: Body field
    * Webform Content Type
    * Timeline Block (paragraph.timeline_item.p_b_timeline_body)
+   * Text Area Block
 
 * Webform
 
