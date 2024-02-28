@@ -1,5 +1,5 @@
 * Archive 
- * Major - Minor Field, Pathways field, Program Features Field
+    * Major - Minor Field, Pathways field, Program Features Field
  * Temporary transition page - Body field
 
 * Block Body 
