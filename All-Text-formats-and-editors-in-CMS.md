@@ -1,28 +1,28 @@
 * Archive 
-    * Major - Minor Field, Pathways field, Program Features Field
-    * Temporary transition page - Body field
+    * Major Content Type: Minor Field, Pathways field, Program Features Field
+    * Temporary transition page Content type: Body field
 
 * Block Body 
-   * Card block
-   * Accordion body paragraph (paragraphs.paragraphs_type.accordion_item)
-   * Tab body field paragraph (paragraph.tab_item.p_b_tab_item_body)
+   * Card Block
+   * Accordion Block: Body paragraph (paragraphs.paragraphs_type.accordion_item)
+   * Tab Block: Body field paragraph (paragraph.tab_item.p_b_tab_item_body)
 
 * HTML Code 
 
 * Minimal 
-   * Call to Action block
-   * Display banner
+   * Call to Action Block
+   * Display Banner Block
 
 * Simple 
-   * Person - Bio field, Education field, Additional field
+   * Person Content Type - Bio field, Education field, Additional field
 
 * Standard 
-   * Book page
-   * Builder Page
-   * News
-   * Tandem body field
-   * Webform content type
-   * Timeline (paragraph.timeline_item.p_b_timeline_body)
+   * Book page Content Type
+   * Builder Page Content Type
+   * News Content Type
+   * Tandem Content Type: Body field
+   * Webform Content Type
+   * Timeline Block (paragraph.timeline_item.p_b_timeline_body)
 
 * Webform
 
