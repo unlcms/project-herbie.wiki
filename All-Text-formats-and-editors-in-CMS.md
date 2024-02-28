@@ -8,6 +8,7 @@
    * Tab Block: Body field paragraph (paragraph.tab_item.p_b_tab_item_body)
 
 * HTML Code 
+   * HTML Code Block
 
 * Minimal 
    * Call to Action Block
