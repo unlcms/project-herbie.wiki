@@ -27,5 +27,5 @@
    * Text Area Block
 
 * Webform
-   * For HTML Editor: Element text format
+   * For HTML Editor: For Element text format.Used for Basic HTML webform element
 * Plain text
