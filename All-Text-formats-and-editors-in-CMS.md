@@ -4,7 +4,6 @@
 
 * Block Body 
    * Card Block
-   * Accordion Block: Body paragraph (paragraphs.paragraphs_type.accordion_item)
    * Tab Block: Body field paragraph (paragraph.tab_item.p_b_tab_item_body)
 
 * HTML Code 
@@ -26,6 +25,7 @@
    * Webform Content Type
    * Timeline Block (paragraph.timeline_item.p_b_timeline_body)
    * Text Area Block
+   * Accordion Block: Body paragraph (paragraphs.paragraphs_type.accordion_item)
 
 * Webform
    * For HTML Editor: For Element text format.Used for Basic HTML webform element
