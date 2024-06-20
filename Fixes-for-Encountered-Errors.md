@@ -8,7 +8,7 @@ If brew was used to install mariadb, run
 
 * `brew mariadb uninstall`
 * `brew services restart httpd`
-* check the homebrew folder under opt to see if MariaDB has been completely removed
+* check the homebrew folder under opt to see if MariaDB folder has been completely removed
 * find and remove etc/my.cnf, my.cnf.d, my.cnf.default,var/mysql/
 * `brew services restart httpd`
 * `brew mariadb uninstall`
