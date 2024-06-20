@@ -12,3 +12,6 @@ If brew was used to install mariadb, run
 * find and delete etc/my.cnf, my.cnf.d, my.cnf.default, var/mysql/ under homebrew folder
 * `brew services restart httpd`
 * `brew mariadb install`
+* `brew services start mariadb`
+* `MariaDB-secure-installation`
+
