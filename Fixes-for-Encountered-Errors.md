@@ -13,5 +13,5 @@ If brew was used to install mariadb, run
 * `brew services restart httpd`
 * `brew install mariadb`
 * `brew services start mariadb`
-* `MariaDB-secure-installation`
+* `sudo mysql_secure_installation`
 
