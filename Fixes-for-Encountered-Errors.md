@@ -35,8 +35,8 @@ If brew was used to install mariadb, run
 * `ALTER USER 'root'@'localhost' IDENTIFIED BY 'newrootpassword';`
 * `exit`
 
-To test if this is working, restart your computer device and run 
-`brew services start mariadb@10.6.18`
-`sudo mysql`
+To test if this is working after a system shutdown, restart your computer device and run 
+* `brew services start mariadb@10.6.18`
+* `sudo mysql`
 
 
