@@ -39,4 +39,5 @@ To test if this is working after a system shutdown, restart your computer device
 * `brew services start mariadb@10.6.18`
 * `sudo mysql`
 
+If this still doesn't work, run fix 2 again but use `mysql.server start` instead of `homebrew services start`
 
