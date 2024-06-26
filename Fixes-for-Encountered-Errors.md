@@ -16,7 +16,7 @@ If brew was used to install mariadb, run
 * `brew services start mariadb`
 * `sudo mysql_secure_installation`
 
-If issue reappears the next day after a device restart, there seems to be an issue with the latest mariadb version so we will go ahead and use a different version 
+### Fix 2 - If issue reappears the next day after a device restart, there seems to be an issue with the latest mariadb version so we will go ahead and use a different version 
 
 * `brew uninstall mariadb`
 * `sudo rm -rf /opt/homebrew/etc/mecabrc`
