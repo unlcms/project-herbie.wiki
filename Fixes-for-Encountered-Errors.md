@@ -20,12 +20,12 @@ If brew was used to install mariadb, run
 
 * `brew uninstall mariadb`
 * `sudo rm -rf /opt/homebrew/etc/mecabrc`
-* check the homebrew folder under opt to see if MariaDB folder has been completely removed
-* find and delete etc/my.cnf, my.cnf.d, my.cnf.default, var/mysql/ under homebrew folder or run the commands below to delete the files
-`rm -rf /opt/homebrew/var/mysql`
-`rm -rf /opt/homebrew/etc/my.cnf`
-`rm -rf /opt/homebrew/etc/my.cnf.d`
-`rm -rf /opt/homebrew/etc/my.cnf.default`
+* Check the homebrew folder under opt to see if MariaDB folder has been completely removed
+* Find and delete etc/my.cnf, my.cnf.d, my.cnf.default, var/mysql/ under homebrew folder or run the commands below to delete the files
+* * `rm -rf /opt/homebrew/var/mysql`
+* * `rm -rf /opt/homebrew/etc/my.cnf`
+* * `rm -rf /opt/homebrew/etc/my.cnf.d`
+* * `rm -rf /opt/homebrew/etc/my.cnf.default`
 * Restart your computer device 
 * Check the homebrew folder under opt to see if the MariaDB folder has been completely removed. This is an important step. 
 * `brew install mariadb@10.6`
