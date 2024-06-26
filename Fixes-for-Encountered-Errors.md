@@ -26,7 +26,7 @@ If brew was used to install mariadb, run
 * * `rm -rf /opt/homebrew/etc/my.cnf`
 * * `rm -rf /opt/homebrew/etc/my.cnf.d`
 * * `rm -rf /opt/homebrew/etc/my.cnf.default`
-* Restart your computer device 
+* Restart your computer device(important step!)
 * Check the homebrew folder under opt to see if the MariaDB folder has been completely removed. This is an important step. 
 * `brew install mariadb@10.6`
 * Make sure to add the MariaDB location to your bash/zsh path. It should give you the command to run for adding it to your path after you run the MariaDB installation
