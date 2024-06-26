@@ -28,15 +28,15 @@ If brew was used to install mariadb, run
 * * `rm -rf /opt/homebrew/etc/my.cnf.default`
 * Restart your computer device(important step!)
 * Check the homebrew folder under opt to see if the MariaDB folder has been completely removed. This is an important step. 
-* `brew install mariadb@10.6.19`
+* `brew install mariadb@10.6.18`
 * Make sure to add the MariaDB location to your bash/zsh path. It should give you the command to run for adding it to your path after you run the MariaDB installation
-* ``brew services start mariadb@10.6.19``
+* ``brew services start mariadb@10.6.18``
 * Open a new terminal and run `sudo mysql`
 * `ALTER USER 'root'@'localhost' IDENTIFIED BY 'newrootpassword';`
 * `exit`
 
 To test if this is working after a system shutdown, restart your computer device and run 
-* `brew services start mariadb@10.6.19`
+* `brew services start mariadb@10.6.18`
 * `sudo mysql`
 
 If this still doesn't work, run fix 2 again but use `mysql.server start` instead of `homebrew services start`
