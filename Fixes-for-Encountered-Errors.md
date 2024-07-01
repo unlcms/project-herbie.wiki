@@ -39,7 +39,7 @@ To test if this is working after a system shutdown, restart your computer device
 * `brew services start mariadb@10.6`
 * `sudo mysql`
 
-* If this still doesn't work, repeat fix 2 again but use `mysql.server start` instead of `homebrew services start`
+* If this still doesn't work, repeat fix 2 again but use `mysql.server start` instead of `brew services start`
 * If the issue persists again, increase your server memory and other execution timeframes just for testing purposes in your php.ini file and repeat fix 2 steps. Analyze/modify/troubleshoot based on error messages you may receive.
   * memory_limit = 512M #or try -1
   * max_input_time = 300
