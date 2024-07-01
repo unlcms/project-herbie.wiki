@@ -36,7 +36,7 @@ If brew was used to install mariadb, run
 * `exit`
 
 To test if this is working after a system shutdown, restart your computer device and run 
-* `brew services start mariadb@10.6.18`
+* `brew services start mariadb@10.6`
 * `sudo mysql`
 
 * If this still doesn't work, repeat fix 2 again but use `mysql.server start` instead of `homebrew services start`
