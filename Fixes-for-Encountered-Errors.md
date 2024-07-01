@@ -37,9 +37,9 @@ If brew was used to install mariadb, run
 
 To test if this is working after a system shutdown, restart your computer device and run 
 * `brew services start mariadb@10.6`
-* `sudo mysql`
+* `sudo mysql` (Use your computer login password. If it's asking you to set up a password after that, you may need to go through that process) 
 
-* If this still doesn't work, repeat fix 2 again but use `mysql.server start` instead of `brew services start`
+* If it's not giving you the tmp socket error again, then the issue seems like it's resolved. Otherwise, repeat fix 2 again but use `mysql.server start` instead of `brew services start`
 * If the issue persists again, increase your server memory and other execution timeframes just for testing purposes in your php.ini file and repeat fix 2 steps. Analyze/modify/troubleshoot/google based on error messages you may receive.
   * memory_limit = 512M #or try -1
   * max_input_time = 300
