@@ -2,7 +2,8 @@ Drupal Code Best Practices and Tips offers a collection of guidelines and recomm
 
 ## Best Practices 
 ### 1. Twig
-To prevent Drupal from adding extra <div> tags when outputting field values, use the following approach:
-content.n_news_image_credit.0['#context'].value
+To prevent Drupal from adding extra `<div>` tags when outputting field values, use the following approach:
+
+`content.n_news_image_credit.0['#context'].value`
 instead of simply using:
-content.n_news_image_credit.
+`content.n_news_image_credit.`
