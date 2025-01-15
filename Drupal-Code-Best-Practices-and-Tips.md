@@ -6,4 +6,4 @@ To prevent Drupal from adding extra `<div>` tags when outputting field values, u
 
 `content.n_news_image_credit.0['#context'].value`
 instead of simply using:
-`content.n_news_image_credit.` unless you have an existing twig template for that field where you add tags and CSS. Like f`ield--node--n_news_image_credit.html.twig`.
+`content.n_news_image_credit.` unless you have an existing twig template for that field where you add tags and CSS. For example, if you have a file named like so `field--node--n_news_image_credit.html.twig`.
