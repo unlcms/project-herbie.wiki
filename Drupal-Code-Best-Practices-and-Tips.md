@@ -1,0 +1,1 @@
+Drupal Code Best Practices and Tips offers a collection of guidelines and recommendations for writing clean, efficient, and maintainable code within the Drupal ecosystem. This page covers essential coding standards, module development tips, performance optimization techniques, and best practices for security and accessibility, ensuring high-quality Drupal projects.
