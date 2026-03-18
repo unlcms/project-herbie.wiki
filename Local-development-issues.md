@@ -9,7 +9,9 @@ Comes from the image_effects module and a library that uses dgettext.
 
 Temp change to "fix" the problem:
 
-vendor/lsolesen/pel/src/Pel.php
+vendor/lsolesen/pel/src/Pel.php 
+or
+vendor/fileeye/pel/src/Pel.php
 
 ```php
 self::$hasdgetext = false;//function_exists('dgettext');
